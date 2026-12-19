@@ -1,8 +1,8 @@
 # Homebrew cask. Lives in github.com/tammaroivan/homebrew-tap as Casks/cuttle.rb;
 # scripts/release.sh writes an updated copy (version + sha256) to build/cuttle.rb.
 cask "cuttle" do
-  version "0.3.1"
-  sha256 "12f4a0d6e40b25a43c20201539c6215041b13cc947a6ed3c133225bd2aed9fcc"
+  version "0.3.2"
+  sha256 "c0a55d6d2b8b08bb855531c992373ee1c16b6733e55bca98bdc29b3033b6e430"
 
   url "https://github.com/tammaroivan/cuttle/releases/download/v#{version}/Cuttle-#{version}.zip"
   name "Cuttle"
